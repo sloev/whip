@@ -1,10 +1,7 @@
 name: Build server image and deploy to dev environment
 
-on: 
-  push:
-    tags:
-      - '*-dev'
-
+on:
+  workflow_dispatch: {}
 env:
   AWS_REGION: eu-north-1
   ECR_REGISTRY: 590877988961.dkr.ecr.eu-north-1.amazonaws.com
